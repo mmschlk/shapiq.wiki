@@ -1,1 +1,1 @@
-Developed with ❤️ by the shapiq team. <img src="https://raw.githubusercontent.com/mmschlk/shapiq/main/docs/source/_static/logo/logo_shapiq_light.svg" alt="shapiq_logo" align="right" height="40px"/>
+Developed with ❤️ by the shapiq team. <img src="https://raw.githubusercontent.com/mmschlk/shapiq/main/docs/source/_static/logo/logo_shapiq_light.svg" alt="shapiq_logo" align="left" height="30px"/>
