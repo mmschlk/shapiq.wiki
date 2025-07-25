@@ -17,3 +17,9 @@ An `ExactComputer` is a computer, that uses naive enumeration of all possible co
 
 #### Model-Specific Computer
 A model-specific computer is a computer, that leverages the structure of a machine learning model to compute the exact InteractionValues, without the need of enumerating all possible coalitions $S \subseteq \mathcal{N}$. Examples are the `TreeSHAPIQ`.
+
+## Explainer
+An `Explainer` is an object which computes any kind of InteractionValues for a machine learning model. Therein, an explainer may use an approximator or a computer. The key is that an explainer needs to convert the machine learning model into an explanation game. This is usually achieved with an imputer.
+
+## Imputer
+An `Imputer` is an object which turns a machine learning model into a cooperative game in the setting of model explanation.
